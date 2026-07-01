@@ -23,8 +23,8 @@ export default function HomePage() {
         Kanyakumari, Kodaikanal and across Tamil Nadu
       </h1>
       <Hero />
-      <About />
       <Services />
+      <About />
       <Portfolio />
       <WhyChooseUs />
       <Process />
